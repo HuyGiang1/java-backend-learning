@@ -1,12 +1,5 @@
 # Java Backend Learning
 
-Ghi chú và bài tập theo từng buổi học. Mở một buổi để xem ghi chú và file thực hành. Đánh dấu `[x]` khi đã hoàn thành.
-
-[Mẫu báo cáo Chủ nhật](reports/template.md) · [Lịch sử commit](https://github.com/HuyGiang1/java-backend-learning/commits/main/)
-
-## Java Core
-
-Tập trung vào mảng (array), `ArrayList` và `LinkedList`. So sánh cách truy cập, thêm và xóa phần tử qua bài tập. Bỏ qua phần Date và các buổi ôn tập.
 
 - [ ] [Buổi 01](java-core/lesson-01/) · [Thực hành](java-core/lesson-01/Lesson01.java)
 - [ ] [Buổi 02](java-core/lesson-02/) · [Thực hành](java-core/lesson-02/Lesson02.java)
