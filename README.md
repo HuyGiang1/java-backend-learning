@@ -21,8 +21,8 @@
 
 ## SQL
 
-- [ ] [Buổi 01](sql/lesson-01/) · [Thực hành](sql/lesson-01/exercises.sql)
-- [ ] [Buổi 02](sql/lesson-02/) · [Thực hành](sql/lesson-02/exercises.sql)
+- [x] [Buổi 01](sql/lesson-01/) · [Thực hành](sql/lesson-01/exercises.sql)
+- [x] [Buổi 02](sql/lesson-02/) · [Thực hành](sql/lesson-02/exercises.sql)
 - [ ] [Buổi 03](sql/lesson-03/) · [Thực hành](sql/lesson-03/exercises.sql)
 - [ ] [Buổi 04](sql/lesson-04/) · [Thực hành](sql/lesson-04/exercises.sql)
 - [ ] [Buổi 05](sql/lesson-05/) · [Thực hành](sql/lesson-05/exercises.sql)
